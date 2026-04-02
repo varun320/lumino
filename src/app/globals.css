@@ -1,26 +1,74 @@
 @import "tailwindcss";
 
+/* ── Dark-only palette ── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-cream: #1A1714;
+  --color-warm-white: #242019;
+  --color-charcoal: #F5F0E8;
+  --color-stone: #A89882;
+  --color-terracotta: #D4885A;
+  --color-sand: #3A332B;
+  --color-espresso: #141010;
+  --color-gold: #C9A67B;
 }
 
+/* ── Tailwind Theme Tokens ── */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: var(--color-cream);
+  --color-warm-white: var(--color-warm-white);
+  --color-charcoal: var(--color-charcoal);
+  --color-stone: var(--color-stone);
+  --color-terracotta: var(--color-terracotta);
+  --color-sand: var(--color-sand);
+  --color-espresso: var(--color-espresso);
+  --color-gold: var(--color-gold);
+
+  --font-heading: "DM Serif Display", serif;
+  --font-body: "DM Sans", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* ── Base Styles ── */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+}
+
+/* ── Smooth scrolling ── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Selection color ── */
+::selection {
+  background-color: var(--color-terracotta);
+  color: white;
+}
+
+/* ── Skip to Content (accessibility) ── */
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background: var(--color-terracotta);
+  color: white;
+}
+
+.skip-to-content:focus {
+  left: 0;
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
 }
