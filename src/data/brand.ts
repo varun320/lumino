@@ -1,5 +1,4 @@
 import { BrandStoryBlock, BrandValue } from "@/types";
-import { brandImages } from "@/lib/candle-images";
 
 export const tagline = "Light That Tells a Story";
 export const subtitle =
@@ -14,19 +13,19 @@ export const storyBlocks: BrandStoryBlock[] = [
   {
     heading: "Where It All Began",
     text: "What started as a weekend experiment in a tiny kitchen has grown into a labor of love. Our founder spent two years perfecting scent profiles — testing hundreds of combinations to find the ones that truly move people. Each Lumino candle carries that same obsessive attention to detail.",
-    image: brandImages.story1,
+    image: "/images/01-ember-and-oak.png",
     imagePosition: "right",
   },
   {
     heading: "Crafted by Hand, Always",
     text: "We pour every candle by hand in our studio. No assembly lines, no shortcuts. Each wick is hand-placed, each label applied with care. This isn't just about quality control — it's about maintaining a connection between the maker and the thing being made.",
-    image: brandImages.story2,
+    image: "/images/08-sage-and-rosemary.png",
     imagePosition: "left",
   },
   {
     heading: "Scent as Storytelling",
     text: "We think of fragrance the way a writer thinks of words. Each candle has three layers — top notes that greet you, heart notes that define the character, and base notes that linger in memory. Together, they tell a story that unfolds slowly, filling your space with warmth and intention.",
-    image: brandImages.story3,
+    image: "/images/04-wild-jasmine.png",
     imagePosition: "right",
   },
 ];

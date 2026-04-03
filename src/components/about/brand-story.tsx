@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { storyBlocks } from "@/data/brand";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 
@@ -18,11 +19,11 @@ export function BrandStory() {
               direction={block.imagePosition === "left" ? "left" : "right"}
             >
               <div className="relative aspect-3/4 overflow-hidden rounded-2xl group md:[direction:ltr]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                <Image
                   src={block.image}
                   alt={block.heading}
-                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
             </ScrollReveal>

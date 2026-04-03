@@ -1,5 +1,4 @@
 import { Product } from "@/types";
-import { candleImages } from "@/lib/candle-images";
 
 export const products: Product[] = [
   {
@@ -8,7 +7,7 @@ export const products: Product[] = [
     name: "Ember & Oak",
     price: 42,
     category: "woody",
-    image: candleImages["ember-and-oak"],
+    image: "/images/01-ember-and-oak.png",
     description:
       "A warm, grounding blend that evokes evenings by the fireplace. Rich oak and smoky ember notes create an atmosphere of quiet sophistication, perfect for unwinding after a long day.",
     scentNotes: {
@@ -24,7 +23,7 @@ export const products: Product[] = [
     name: "Cedar Hollow",
     price: 38,
     category: "woody",
-    image: candleImages["cedar-hollow"],
+    image: "/images/02-cedar-hollow.png",
     description:
       "Inspired by walks through ancient cedar forests. This candle captures the crisp, clean scent of freshly cut cedar with an earthy undertone that grounds and centers.",
     scentNotes: {
@@ -40,7 +39,7 @@ export const products: Product[] = [
     name: "Midnight Pine",
     price: 40,
     category: "woody",
-    image: candleImages["midnight-pine"],
+    image: "/images/03-midnight-pine.png",
     description:
       "The deep, resinous scent of pine forests under starlit skies. A contemplative fragrance that brings the outdoors in, with hints of frost and dark berries.",
     scentNotes: {
@@ -56,7 +55,7 @@ export const products: Product[] = [
     name: "Wild Jasmine",
     price: 36,
     category: "floral",
-    image: candleImages["wild-jasmine"],
+    image: "/images/04-wild-jasmine.png",
     description:
       "Delicate yet intoxicating, Wild Jasmine captures the essence of night-blooming flowers. A romantic scent that fills the room with soft, floral elegance.",
     scentNotes: {
@@ -72,7 +71,7 @@ export const products: Product[] = [
     name: "Peony Garden",
     price: 38,
     category: "floral",
-    image: candleImages["peony-garden"],
+    image: "/images/05-peony-garden.png",
     description:
       "A lush, garden-inspired blend of peony petals and soft rose. This candle brings the beauty of a spring garden indoors, with a fresh, dewy quality that lifts the spirit.",
     scentNotes: {
@@ -88,7 +87,7 @@ export const products: Product[] = [
     name: "Bergamot Sun",
     price: 34,
     category: "citrus",
-    image: candleImages["bergamot-sun"],
+    image: "/images/06-bergamot-sun.png",
     description:
       "Bright and uplifting, Bergamot Sun captures golden mornings and Mediterranean warmth. A vibrant citrus opening gives way to a smooth, sunny heart.",
     scentNotes: {
@@ -104,7 +103,7 @@ export const products: Product[] = [
     name: "Lemon Verbena",
     price: 32,
     category: "citrus",
-    image: candleImages["lemon-verbena"],
+    image: "/images/07-lemon-verbena.png",
     description:
       "Clean, herbaceous, and refreshing. Lemon Verbena is the perfect daytime candle — light enough to energize, complex enough to captivate.",
     scentNotes: {
@@ -120,7 +119,7 @@ export const products: Product[] = [
     name: "Sage & Rosemary",
     price: 36,
     category: "herbal",
-    image: candleImages["sage-and-rosemary"],
+    image: "/images/08-sage-and-rosemary.png",
     description:
       "An aromatic journey through herb gardens at dusk. Sage and rosemary intertwine with warm undertones, creating a candle that feels both cleansing and comforting.",
     scentNotes: {
@@ -136,7 +135,7 @@ export const products: Product[] = [
     name: "Lavender Fields",
     price: 34,
     category: "herbal",
-    image: candleImages["lavender-fields"],
+    image: "/images/09-lavender-fields.png",
     description:
       "Transport yourself to the rolling lavender fields of Provence. A calming, soothing scent that promotes relaxation and peaceful evenings.",
     scentNotes: {
@@ -152,7 +151,7 @@ export const products: Product[] = [
     name: "Eucalyptus Mist",
     price: 35,
     category: "herbal",
-    image: candleImages["eucalyptus-mist"],
+    image: "/images/10-eucalyptus-mist.png",
     description:
       "Cool, invigorating, and spa-like. Eucalyptus Mist clears the mind and refreshes the senses with its clean, medicinal-yet-elegant character.",
     scentNotes: {

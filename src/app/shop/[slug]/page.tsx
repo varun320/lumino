@@ -1,6 +1,7 @@
 "use client";
 
 import { useParams } from "next/navigation";
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -60,11 +61,12 @@ export default function ProductDetailPage() {
           className="relative aspect-4/5 overflow-hidden rounded-3xl"
           style={{ clipPath: "polygon(0 0, 100% 0, 100% 92%, 8% 100%)" }}
         >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <Image
             src={product.image}
             alt={product.name}
-            className="absolute inset-0 w-full h-full object-cover"
+            fill
+            priority
+            className="object-cover"
           />
         </motion.div>
 

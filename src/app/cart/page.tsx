@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Trash2, ShoppingBag, Plus, Minus } from "lucide-react";
@@ -77,11 +78,11 @@ export default function CartPage() {
                   href={`/shop/${item.product.slug}`}
                   className="relative w-24 h-28 md:w-28 md:h-32 shrink-0 overflow-hidden rounded-xl"
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <Image
                     src={item.product.image}
                     alt={item.product.name}
-                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </Link>
 

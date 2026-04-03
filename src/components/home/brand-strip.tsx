@@ -1,9 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import { brandStoryIntro } from "@/data/brand";
-import { brandImages } from "@/lib/candle-images";
 import { ArrowRight } from "lucide-react";
 
 export function BrandStrip() {
@@ -15,11 +15,11 @@ export function BrandStrip() {
             className="relative aspect-3/4 overflow-hidden rounded-2xl group"
             style={{ clipPath: "polygon(10% 0, 100% 0, 100% 100%, 0 100%)" }}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={brandImages.craft}
+            <Image
+              src="/images/06-bergamot-sun.png"
               alt="Artisan candle making process"
-              className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              fill
+              className="object-cover group-hover:scale-105 transition-transform duration-700"
             />
           </div>
         </ScrollReveal>
