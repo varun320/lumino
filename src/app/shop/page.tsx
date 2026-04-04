@@ -14,19 +14,19 @@ export default function ShopPage() {
   const products = getProductsByCategory(activeCategory);
 
   return (
-    <main className="py-20 md:py-28 px-4 md:px-8 max-w-7xl mx-auto">
+    <main className="py-10 md:py-28 px-3 md:px-8 max-w-7xl mx-auto">
       <ScrollReveal>
-        <div className="text-center mb-12">
-          <h1 className="font-heading text-4xl md:text-5xl text-charcoal">
+        <div className="text-center mb-6 md:mb-12">
+          <h1 className="font-heading text-3xl md:text-5xl text-charcoal">
             Our Collection
           </h1>
-          <p className="mt-4 text-stone font-body max-w-lg mx-auto">
+          <p className="mt-2 md:mt-4 text-sm md:text-base text-stone font-body max-w-lg mx-auto">
             Each candle is hand-poured with intention. Find the scent that speaks to you.
           </p>
         </div>
       </ScrollReveal>
 
-      <div className="flex justify-center mb-12">
+      <div className="flex justify-center mb-6 md:mb-12">
         <CategoryFilter
           categories={categories}
           activeCategory={activeCategory}
@@ -36,7 +36,7 @@ export default function ShopPage() {
 
       <motion.div
         layout
-        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-6"
       >
         <AnimatePresence mode="popLayout">
           {products.map((product, index) => (

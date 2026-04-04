@@ -6,8 +6,8 @@ import { ScrollReveal } from "@/components/ui/scroll-reveal";
 
 export function BrandStory() {
   return (
-    <section className="py-14 md:py-20 px-4 md:px-8 max-w-7xl mx-auto">
-      <div className="flex flex-col gap-14 md:gap-20">
+    <section className="py-8 md:py-20 px-3 md:px-8 max-w-7xl mx-auto">
+      <div className="flex flex-col gap-10 md:gap-20">
         {storyBlocks.map((block, index) => (
           <div
             key={index}

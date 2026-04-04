@@ -32,14 +32,14 @@ export function ProductCard({ product }: ProductCardProps) {
             <ArrowUpRight className="w-4 h-4 text-charcoal" />
           </div>
         </div>
-        <div className="p-5">
-          <p className="text-[11px] uppercase tracking-[0.15em] text-terracotta font-medium">
+        <div className="p-3 md:p-5">
+          <p className="text-[10px] md:text-[11px] uppercase tracking-[0.15em] text-terracotta font-medium">
             {product.category}
           </p>
-          <h3 className="font-heading text-lg text-charcoal mt-1 group-hover:text-terracotta transition-colors duration-200">
+          <h3 className="font-heading text-sm md:text-lg text-charcoal mt-0.5 md:mt-1 group-hover:text-terracotta transition-colors duration-200 line-clamp-1">
             {product.name}
           </h3>
-          <p className="text-stone font-medium mt-2">
+          <p className="text-stone font-medium mt-1 md:mt-2 text-sm md:text-base">
             {formatPrice(product.price)}
           </p>
         </div>

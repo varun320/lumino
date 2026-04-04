@@ -338,7 +338,7 @@ export function Hero() {
       {/* Main content */}
       <div className="relative z-30 flex h-full max-w-7xl mx-auto px-4 md:px-8">
         {/* Left: text */}
-        <div className="flex flex-col justify-center flex-1 text-center md:text-left py-20">
+        <div className="flex flex-col justify-center flex-1 text-center md:text-left py-12 md:py-20">
           <motion.div
             initial={{ width: 0 }}
             animate={{ width: 48 }}
@@ -359,7 +359,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
-            className="font-heading text-5xl md:text-7xl lg:text-[5.5rem] text-white max-w-3xl leading-[1.05]"
+            className="font-heading text-4xl md:text-7xl lg:text-[5.5rem] text-white max-w-3xl leading-[1.05]"
           >
             Light That Tells
             <br />
@@ -380,7 +380,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.5 }}
-            className="mt-6 max-w-md text-white/55 text-base md:text-lg font-body leading-relaxed mx-auto md:mx-0"
+            className="mt-4 md:mt-6 max-w-md text-sm md:text-lg text-white/55 font-body leading-relaxed mx-auto md:mx-0"
           >
             Candles crafted from natural waxes and essential oils.
             Each scent is a chapter — earthy, warm, unforgettable.
@@ -390,7 +390,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.7 }}
-            className="mt-10 mx-auto md:mx-0"
+            className="mt-6 md:mt-10 mx-auto md:mx-0"
           >
             <Link href="/shop">
               <Button size="lg" arrow>Shop Collection</Button>

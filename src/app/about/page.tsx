@@ -13,7 +13,7 @@ export default function AboutPage() {
       <Values />
 
       {/* Closing CTA */}
-      <section className="py-14 md:py-20 text-center px-4">
+      <section className="py-8 md:py-20 text-center px-3 md:px-4">
         <ScrollReveal>
           <p className="text-stone font-body mb-4">
             Ready to find your signature scent?

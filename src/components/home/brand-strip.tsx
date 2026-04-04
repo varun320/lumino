@@ -8,8 +8,8 @@ import { ArrowRight } from "lucide-react";
 
 export function BrandStrip() {
   return (
-    <section className="bg-sand py-16 md:py-24">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-14 items-center">
+    <section className="bg-sand py-10 md:py-24">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-14 items-center">
         <ScrollReveal direction="left">
           <div
             className="relative aspect-3/4 overflow-hidden rounded-2xl group"

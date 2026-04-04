@@ -18,7 +18,7 @@ export function NewsletterForm() {
   }
 
   return (
-    <section className="bg-espresso py-20 md:py-28 relative z-10">
+    <section className="bg-espresso py-12 md:py-28 relative z-10">
       <ScrollReveal>
         <div className="max-w-xl mx-auto px-4 md:px-8 text-center">
           <h2 className="font-heading text-3xl md:text-4xl text-white">

@@ -21,7 +21,7 @@ export default function CartPage() {
 
   if (items.length === 0) {
     return (
-      <main className="py-28 px-4 max-w-7xl mx-auto text-center">
+      <main className="py-16 md:py-28 px-3 md:px-4 max-w-7xl mx-auto text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -50,16 +50,16 @@ export default function CartPage() {
   }
 
   return (
-    <main className="py-16 md:py-24 px-4 md:px-8 max-w-7xl mx-auto">
+    <main className="py-8 md:py-24 px-3 md:px-8 max-w-7xl mx-auto">
       <motion.h1
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="font-heading text-3xl md:text-4xl text-charcoal mb-10"
+        className="font-heading text-2xl md:text-4xl text-charcoal mb-6 md:mb-10"
       >
         Your Cart
       </motion.h1>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-10">
         {/* Cart Items */}
         <div className="lg:col-span-2 space-y-4">
           <AnimatePresence mode="popLayout">

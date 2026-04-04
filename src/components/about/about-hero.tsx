@@ -15,7 +15,7 @@ export function AboutHero() {
   return (
     <div
       ref={ref}
-      className="relative h-[60vh] min-h-[400px] overflow-hidden"
+      className="relative h-[50vh] md:h-[60vh] min-h-[300px] md:min-h-[400px] overflow-hidden"
       style={{ clipPath: "ellipse(75% 90% at 50% 0%)" }}
     >
       <motion.div className="absolute inset-0" style={{ y }}>
