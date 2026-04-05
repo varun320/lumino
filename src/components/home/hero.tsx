@@ -161,7 +161,7 @@ function ScatteredBackground() {
   return (
     <div
       ref={ref}
-      className="absolute inset-0 z-[2] pointer-events-none"
+      className="absolute inset-0 z-2 pointer-events-none"
       aria-hidden="true"
     >
       {bgIcons.map((item, i) => (
@@ -300,7 +300,7 @@ const floatingLine = {
 export function Hero() {
   return (
     <section
-      className="relative h-screen min-h-150 overflow-hidden bg-espresso"
+      className="relative min-h-svh overflow-hidden border-b-2 border-charcoal bg-cream flex items-center"
       style={{ clipPath: "polygon(0 0, 100% 0, 100% 92%, 50% 100%, 0 92%)" }}
     >
       {/* Scattered SVG graphics background */}
@@ -308,25 +308,29 @@ export function Hero() {
 
       {/* Radial warmth from center */}
       <div
-        className="absolute inset-0 z-[3] pointer-events-none"
+        className="absolute inset-0 z-3 pointer-events-none"
         style={{
-          background: "radial-gradient(ellipse 60% 50% at 35% 55%, rgba(196,120,74,0.12) 0%, transparent 70%)",
+          background: "radial-gradient(ellipse 60% 50% at 35% 55%, rgba(241,100,47,0.14) 0%, transparent 70%)",
         }}
       />
 
       {/* Edge vignette */}
-      <div className="absolute inset-0 z-[3] pointer-events-none" style={{
-        background: "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 40%, rgba(30,22,16,0.5) 100%)",
-      }} />
+      <div
+        className="absolute inset-0 z-3 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 45%, rgba(21,18,15,0.08) 100%)",
+        }}
+      />
 
       <FloatingEmbers />
 
       {/* Decorative SVG rings */}
-      <div className="absolute inset-0 z-[15] pointer-events-none" aria-hidden="true">
-        <svg className="absolute top-[15%] left-[8%] w-48 h-48 opacity-20" viewBox="0 0 200 200">
-          <motion.circle cx="100" cy="100" r="80" fill="none" stroke="#C4784A" strokeWidth="0.5" {...floatingLine} />
+      <div className="absolute inset-0 z-15 pointer-events-none" aria-hidden="true">
+        <svg className="absolute top-[12%] left-[6%] w-48 h-48 opacity-25" viewBox="0 0 200 200">
+          <motion.circle cx="100" cy="100" r="80" fill="none" stroke="#15120f" strokeWidth="1" {...floatingLine} />
         </svg>
-        <svg className="absolute bottom-[20%] right-[10%] w-32 h-32 opacity-15" viewBox="0 0 200 200">
+        <svg className="absolute bottom-[18%] right-[10%] w-32 h-32 opacity-15" viewBox="0 0 200 200">
           <motion.circle
             cx="100" cy="100" r="60" fill="none" stroke="#B8956A" strokeWidth="0.5"
             animate={{ pathLength: [0, 1, 0], opacity: [0, 0.25, 0] }}
@@ -336,21 +340,21 @@ export function Hero() {
       </div>
 
       {/* Main content */}
-      <div className="relative z-30 flex h-full max-w-7xl mx-auto px-4 md:px-8">
+      <div className="neo-panel relative z-30 mx-auto flex h-full max-w-7xl flex-col overflow-hidden bg-warm-white/95 px-4 pt-0 pb-10 md:flex-row md:items-stretch md:px-0 md:pb-0 md:my-auto">
         {/* Left: text */}
-        <div className="flex flex-col justify-center flex-1 text-center md:text-left py-12 md:py-20">
+        <div className="flex flex-1 flex-col justify-center p-6 text-center md:text-left md:p-10 lg:p-12 md:pr-8 lg:pr-12">
           <motion.div
             initial={{ width: 0 }}
             animate={{ width: 48 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="h-px bg-terracotta/60 mb-6 mx-auto md:mx-0"
+            className="h-px bg-charcoal/70 mb-6 mx-auto md:mx-0"
           />
 
           <motion.p
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: "easeOut", delay: 0.2 }}
-            className="text-[11px] uppercase tracking-[0.4em] text-white/50 font-medium mb-5"
+            className="text-[11px] uppercase tracking-[0.4em] text-charcoal/55 font-semibold mb-5"
           >
             Hand-poured with intention
           </motion.p>
@@ -359,14 +363,14 @@ export function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
-            className="font-heading text-4xl md:text-7xl lg:text-[5.5rem] text-white max-w-3xl leading-[1.05]"
+            className="font-heading text-4xl md:text-7xl lg:text-[5.5rem] text-charcoal max-w-3xl leading-[1.02]"
           >
             Light That Tells
             <br />
             <motion.span
               className="inline-block text-transparent bg-clip-text"
               style={{
-                backgroundImage: "linear-gradient(135deg, #C4784A, #B8956A, #E8DED1)",
+                backgroundImage: "linear-gradient(135deg, #f1642f, #efb046, #15120f)",
                 backgroundSize: "200% 200%",
               }}
               animate={{ backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"] }}
@@ -380,7 +384,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.5 }}
-            className="mt-4 md:mt-6 max-w-md text-sm md:text-lg text-white/55 font-body leading-relaxed mx-auto md:mx-0"
+            className="mt-4 md:mt-6 max-w-md text-sm md:text-lg text-stone font-body leading-relaxed mx-auto md:mx-0"
           >
             Candles crafted from natural waxes and essential oils.
             Each scent is a chapter — earthy, warm, unforgettable.
@@ -403,14 +407,16 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, ease: "easeOut", delay: 0.5 }}
-          className="hidden md:flex items-center justify-center w-80 lg:w-96"
+          className="hidden md:flex w-auto shrink-0 items-center justify-start self-stretch bg-espresso md:py-10 md:pl-0 md:pr-10"
         >
-          <motion.div
-            animate={{ y: [0, -12, 0] }}
-            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <InteractiveCandle className="w-56 lg:w-64 h-auto" tilt={-5} />
-          </motion.div>
+          <div className="flex h-full w-auto items-center justify-start p-6 lg:p-8 -rotate-1">
+            <motion.div
+              animate={{ y: [0, -12, 0] }}
+              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+            >
+              <InteractiveCandle className="w-56 lg:w-64 h-auto" tilt={-5} />
+            </motion.div>
+          </div>
         </motion.div>
       </div>
 
@@ -420,7 +426,7 @@ export function Hero() {
         animate={{ y: [0, 8, 0] }}
         transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
       >
-        <div className="w-px h-10 bg-linear-to-b from-transparent via-white/30 to-transparent" />
+        <div className="w-px h-10 bg-linear-to-b from-transparent via-charcoal/40 to-transparent" />
       </motion.div>
     </section>
   );

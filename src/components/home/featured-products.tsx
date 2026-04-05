@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { getFeaturedProducts } from "@/data/products";
+import { getFeaturedProducts } from "@/lib/product-helpers";
 import { ProductCard } from "@/components/product/product-card";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 
@@ -32,6 +32,6 @@ export function FeaturedProducts() {
           View All
         </Link>
       </ScrollReveal>
-    </section>
+    </section>   
   );
 }

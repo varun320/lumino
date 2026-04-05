@@ -28,7 +28,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           animate={{ height: "auto", opacity: 1 }}
           exit={{ height: 0, opacity: 0 }}
           transition={{ duration: 0.3, ease: "easeOut" }}
-          className="md:hidden bg-espresso overflow-hidden"
+          className="md:hidden border-t-2 border-charcoal bg-warm-white overflow-hidden"
         >
           <div className="px-4 py-6 flex flex-col gap-4">
             {navLinks.map((link) => (
@@ -37,10 +37,10 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 href={link.href}
                 onClick={onClose}
                 className={cn(
-                  "text-sm uppercase tracking-wider transition-colors duration-150",
+                  "neo-chip px-3 py-2 text-sm uppercase tracking-wider transition-colors duration-150",
                   pathname === link.href
-                    ? "text-terracotta"
-                    : "text-white/60 hover:text-white"
+                    ? "bg-terracotta text-charcoal"
+                    : "text-charcoal hover:bg-gold/45"
                 )}
               >
                 {link.label}

@@ -13,12 +13,17 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export function Values() {
   return (
-    <section className="bg-sand py-8 md:py-20">
+    <section className="bg-sand py-8 md:py-20 border-y-2 border-charcoal">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <ScrollReveal>
-          <h2 className="font-heading text-2xl md:text-4xl text-charcoal text-center mb-6 md:mb-10">
+          <div className="neo-panel mx-auto max-w-2xl bg-warm-white p-5 md:p-8 text-center mb-6 md:mb-10">
+            <p className="text-[11px] uppercase tracking-[0.35em] text-charcoal/55 font-semibold mb-3">
+              Core values
+            </p>
+            <h2 className="font-heading text-2xl md:text-4xl text-charcoal">
             What We Stand For
-          </h2>
+            </h2>
+          </div>
         </ScrollReveal>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
@@ -27,13 +32,13 @@ export function Values() {
             return (
               <ScrollReveal key={value.title} delay={index * 0.1}>
                 <motion.div
-                  whileHover={{ y: -4 }}
+                  whileHover={{ y: -4, rotate: -0.5 }}
                   transition={{ duration: 0.2 }}
-                  className="text-center bg-warm-white rounded-lg p-5 md:p-8 hover:shadow-[0_4px_20px_rgba(0,0,0,0.06)] transition-shadow duration-200"
+                  className="neo-panel text-center bg-warm-white p-5 md:p-8 hover:shadow-[8px_8px_0_var(--color-charcoal)] transition-all duration-200"
                 >
                   {Icon && (
-                    <div className="w-12 h-12 bg-terracotta/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <Icon className="w-6 h-6 text-terracotta" />
+                    <div className="w-12 h-12 bg-terracotta/15 border-2 border-charcoal flex items-center justify-center mx-auto mb-4 shadow-[4px_4px_0_var(--color-charcoal)]">
+                      <Icon className="w-6 h-6 text-charcoal" />
                     </div>
                   )}
                   <h3 className="font-heading text-xl text-charcoal">

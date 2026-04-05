@@ -13,16 +13,21 @@ export default function AboutPage() {
       <Values />
 
       {/* Closing CTA */}
-      <section className="py-8 md:py-20 text-center px-3 md:px-4">
+      <section className="py-8 md:py-20 px-3 md:px-8">
         <ScrollReveal>
-          <p className="text-stone font-body mb-4">
-            Ready to find your signature scent?
-          </p>
-          <Link href="/shop">
-            <Button size="lg" arrow>
-              Explore the Collection
-            </Button>
-          </Link>
+          <div className="neo-panel mx-auto max-w-3xl bg-warm-white p-6 md:p-10 text-center">
+            <p className="text-[11px] uppercase tracking-[0.35em] text-charcoal/55 font-semibold mb-4">
+              Final note
+            </p>
+            <p className="text-stone font-body mb-6 max-w-xl mx-auto">
+              Ready to find your signature scent?
+            </p>
+            <Link href="/shop">
+              <Button size="lg" arrow>
+                Explore the Collection
+              </Button>
+            </Link>
+          </div>
         </ScrollReveal>
       </section>
     </>

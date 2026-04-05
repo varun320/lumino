@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { getProductsByCategory } from "@/data/products";
+import { getProductsByCategory } from "@/lib/product-helpers";
 import { ProductCard } from "@/components/product/product-card";
 import { CategoryFilter } from "@/components/ui/category-filter";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
@@ -16,7 +16,10 @@ export default function ShopPage() {
   return (
     <main className="py-10 md:py-28 px-3 md:px-8 max-w-7xl mx-auto">
       <ScrollReveal>
-        <div className="text-center mb-6 md:mb-12">
+        <div className="neo-panel mb-6 md:mb-12 p-6 md:p-8 text-center">
+          <p className="text-[11px] uppercase tracking-[0.4em] text-charcoal/55 font-semibold mb-3">
+            The collection
+          </p>
           <h1 className="font-heading text-3xl md:text-5xl text-charcoal">
             Our Collection
           </h1>
@@ -26,7 +29,7 @@ export default function ShopPage() {
         </div>
       </ScrollReveal>
 
-      <div className="flex justify-center mb-6 md:mb-12">
+      <div className="neo-panel mb-6 md:mb-12 flex justify-center p-4 md:p-6">
         <CategoryFilter
           categories={categories}
           activeCategory={activeCategory}

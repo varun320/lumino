@@ -22,23 +22,23 @@ export function Button({
   return (
     <button
       className={cn(
-        "relative inline-flex items-center justify-center gap-2 font-medium uppercase tracking-wider cursor-pointer overflow-hidden group transition-all duration-300",
+        "relative inline-flex items-center justify-center gap-2 font-semibold uppercase tracking-wider cursor-pointer overflow-hidden group transition-all duration-200 border-2 border-charcoal",
         // Size
-        size === "default" && "px-7 py-3 text-sm rounded-full",
-        size === "lg" && "px-9 py-4 text-sm rounded-full",
+        size === "default" && "px-7 py-3 text-sm",
+        size === "lg" && "px-9 py-4 text-sm",
         // Variants
         variant === "primary" &&
-          "bg-terracotta text-white hover:shadow-[0_6px_24px_rgba(196,120,74,0.35)] hover:-translate-y-0.5 active:translate-y-0 active:shadow-[0_2px_8px_rgba(196,120,74,0.25)]",
+          "bg-terracotta text-charcoal shadow-[4px_4px_0_var(--color-charcoal)] hover:shadow-[6px_6px_0_var(--color-charcoal)] hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0 active:translate-y-0 active:shadow-[3px_3px_0_var(--color-charcoal)]",
         variant === "secondary" &&
-          "bg-warm-white text-charcoal border border-sand hover:border-terracotta hover:text-terracotta hover:-translate-y-0.5 active:translate-y-0",
+          "bg-warm-white text-charcoal shadow-[4px_4px_0_var(--color-charcoal)] hover:bg-gold/40 hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0 active:translate-y-0",
         variant === "outline" &&
-          "bg-transparent text-terracotta border border-terracotta/40 hover:bg-terracotta hover:text-white hover:-translate-y-0.5 active:translate-y-0",
+          "bg-transparent text-charcoal shadow-[4px_4px_0_var(--color-charcoal)] hover:bg-terracotta hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0 active:translate-y-0",
         className
       )}
       {...props}
     >
       {/* Shine sweep on hover */}
-      <span className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-out bg-gradient-to-r from-transparent via-white/15 to-transparent pointer-events-none" />
+      <span className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-out bg-linear-to-r from-transparent via-white/15 to-transparent pointer-events-none" />
       <span className="relative z-10 flex items-center gap-2">
         {children}
         {arrow && (

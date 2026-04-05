@@ -4,6 +4,7 @@ import { Nav } from "@/components/layout/nav";
 import { Footer } from "@/components/layout/footer";
 import { Toast } from "@/components/ui/toast";
 import { AmbientGlow } from "@/components/ui/ambient-glow";
+import { SmoothMotionProvider } from "@/components/ui/smooth-motion-provider";
 import "./globals.css";
 
 const dmSerif = DM_Serif_Display({
@@ -37,15 +38,18 @@ export default function RootLayout({
       className={`${dmSerif.variable} ${dmSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-charcoal font-body">
+        <SmoothMotionProvider />
         <a href="#main-content" className="skip-to-content">
           Skip to content
         </a>
         <AmbientGlow />
-        <Nav />
-        <main id="main-content" className="relative z-10 flex-1">
-          {children}
-        </main>
-        <Footer />
+        <div data-barba="wrapper" className="relative flex min-h-full flex-col">
+          <Nav />
+          <main id="main-content" className="relative z-10 flex-1">
+            {children}
+          </main>
+          <Footer />
+        </div>
         <Toast />
       </body>
     </html>

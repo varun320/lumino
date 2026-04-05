@@ -1,15 +1,19 @@
 @import "tailwindcss";
 
-/* ── Dark-only palette ── */
+/* ── Neo-brutalist warm palette ── */
 :root {
-  --color-cream: #1A1714;
-  --color-warm-white: #242019;
-  --color-charcoal: #F5F0E8;
-  --color-stone: #A89882;
-  --color-terracotta: #D4885A;
-  --color-sand: #3A332B;
-  --color-espresso: #141010;
-  --color-gold: #C9A67B;
+  --color-cream: #f5ecdc;
+  --color-warm-white: #fff8ed;
+  --color-charcoal: #15120f;
+  --color-stone: #6e5d49;
+  --color-terracotta: #f1642f;
+  --color-sand: #d8c4a3;
+  --color-espresso: #20160f;
+  --color-gold: #efb046;
+
+  --neo-border: 2px solid var(--color-charcoal);
+  --neo-shadow: 6px 6px 0 var(--color-charcoal);
+  --neo-shadow-hover: 8px 8px 0 var(--color-charcoal);
 }
 
 /* ── Tailwind Theme Tokens ── */
@@ -29,14 +33,34 @@
 
 /* ── Base Styles ── */
 body {
-  background-color: var(--color-cream);
+  background:
+    radial-gradient(circle at 12% 20%, rgba(239, 176, 70, 0.22), transparent 35%),
+    radial-gradient(circle at 90% 10%, rgba(241, 100, 47, 0.18), transparent 32%),
+    repeating-linear-gradient(
+      -35deg,
+      rgba(21, 18, 15, 0.04) 0 1px,
+      transparent 1px 14px
+    ),
+    var(--color-cream);
   color: var(--color-charcoal);
   font-family: var(--font-body);
 }
 
-/* ── Smooth scrolling ── */
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
 }
 
 /* ── Selection color ── */
@@ -53,11 +77,25 @@ html {
   z-index: 100;
   padding: 0.5rem 1rem;
   background: var(--color-terracotta);
-  color: white;
+  color: var(--color-charcoal);
+  border: var(--neo-border);
+  box-shadow: var(--neo-shadow);
 }
 
 .skip-to-content:focus {
   left: 0;
+}
+
+.neo-panel {
+  border: var(--neo-border);
+  box-shadow: var(--neo-shadow);
+  background: var(--color-warm-white);
+}
+
+.neo-chip {
+  border: var(--neo-border);
+  background: var(--color-warm-white);
+  box-shadow: 3px 3px 0 var(--color-charcoal);
 }
 
 /* ── Reduced Motion ── */

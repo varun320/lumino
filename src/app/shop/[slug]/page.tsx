@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
-import { getProductBySlug, getRelatedProducts } from "@/data/products";
+import { getProductBySlug, getRelatedProducts } from "@/lib/product-helpers";
 import { useStore } from "@/store";
 import { QuantitySelector } from "@/components/ui/quantity-selector";
 import { ScentNotes } from "@/components/product/scent-notes";
