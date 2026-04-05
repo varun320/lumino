@@ -4,7 +4,6 @@ import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import gsap from "gsap";
 import Lenis from "lenis";
-import barba from "@barba/core";
 
 declare global {
   interface Window {
@@ -72,26 +71,42 @@ export function SmoothMotionProvider() {
       return;
     }
 
-    // Next App Router handles route changes. Barba is bootstrapped in passive mode
-    // so the project can layer Barba conventions without fighting React navigation.
-    barba.init({
-      debug: false,
-      timeout: 7000,
-      preventRunning: true,
-      prevent: () => true,
-      transitions: [
-        {
-          name: "passive-bridge",
-          leave: () => Promise.resolve(),
-          enter: () => Promise.resolve(),
-        },
-      ],
-    });
+    let disposed = false;
+    let barbaInstance: any = null;
 
-    window.__luminoBarbaReady = true;
+    const initBarba = async () => {
+      const mod = await import("@barba/core");
+      const barba = (mod as any).default ?? mod;
+
+      if (disposed) {
+        return;
+      }
+
+      // Next App Router handles route changes. Barba is bootstrapped in passive mode
+      // so the project can layer Barba conventions without fighting React navigation.
+      barba.init({
+        debug: false,
+        timeout: 7000,
+        preventRunning: true,
+        prevent: () => true,
+        transitions: [
+          {
+            name: "passive-bridge",
+            leave: () => Promise.resolve(),
+            enter: () => Promise.resolve(),
+          },
+        ],
+      });
+
+      barbaInstance = barba;
+      window.__luminoBarbaReady = true;
+    };
+
+    void initBarba();
 
     return () => {
-      barba.destroy();
+      disposed = true;
+      barbaInstance?.destroy?.();
       window.__luminoBarbaReady = false;
     };
   }, []);
